@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.vercel
+# générés au build à partir de documents_pdf/
+public/documents/
+data/index.json
